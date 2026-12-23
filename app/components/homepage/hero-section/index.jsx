@@ -3,6 +3,7 @@
 import { personalData } from "@/utils/data/personal-data";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
+import { projectsData } from "@/utils/data/projects-data";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { FaGithub, FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
@@ -176,7 +177,7 @@ function HeroSection() {
                   <p className="text-xs text-muted">{personalData.designation}</p>
                 </div>
                 <div className="hidden rounded-2xl border border-line bg-bg/90 px-3 py-2 text-right sm:block">
-                  <p className="font-display text-lg font-semibold leading-none">20+</p>
+                  <p className="font-display text-lg font-semibold leading-none">{projectsData.length}+</p>
                   <p className="mt-1 text-[10px] uppercase tracking-widest text-muted">projects</p>
                 </div>
               </div>

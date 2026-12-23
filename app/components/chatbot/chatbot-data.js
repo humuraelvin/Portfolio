@@ -1,3 +1,23 @@
+import { projectsData } from "@/utils/data/projects-data";
+
+/** Builds the chatbot's project knowledge from the real portfolio data. */
+function projectsSummary() {
+  const lines = projectsData.map((p, i) => {
+    const links = [
+      p.live && `live: ${p.live}`,
+      p.playstore && `Google Play: ${p.playstore}`,
+      p.appstore && `App Store: ${p.appstore}`,
+      p.code && `code: ${p.code}`,
+    ]
+      .filter(Boolean)
+      .join(", ");
+    return `${i + 1}. ${p.name} (${p.year}) - ${p.tagline}. ${p.description} Built with ${p.tools.join(", ")}. ${links}`;
+  });
+  return `Elvin has built ${projectsData.length} projects, all listed in the Projects section with live demos and source code:\n\n${lines.join(
+    "\n\n"
+  )}\n\nHighlights: Halo (an AI child digital safety platform, launched December 15, 2026) and Talentix (a creator platform published on Google Play and the App Store).`;
+}
+
 export const personalInfo = {
   about: `Elvin Humura is a passionate full-stack developer with expertise in web development, cybersecurity, and AI technologies. 
 
@@ -15,19 +35,7 @@ Elvin is known for his attention to detail, clean code practices, and ability to
 
 He's particularly strong in full-stack web development and cybersecurity.`,
 
-  projects: `Elvin has developed several impressive projects showcasing his diverse technical skills:
-
-1. Portfolio Website - A modern, responsive Next.js portfolio featuring dark/light theme toggle, smooth animations, and a custom AI chatbot. Built with Next.js, TailwindCSS, and Framer Motion, it demonstrates his frontend expertise and attention to design details. The site includes server-side rendering for optimal performance and SEO.
-
-2. E-commerce Platform - A comprehensive full-stack application with secure payment integration via Stripe, user authentication, product management, and order tracking. The platform features a responsive design, wishlist functionality, and detailed analytics dashboard for administrators. Technologies used include React, Node.js, Express, MongoDB, and Redux for state management.
-
-3. Cybersecurity Analysis Tool - A sophisticated Python-based security vulnerability scanner that identifies potential security threats in web applications. The tool performs automated penetration testing, generates detailed reports, and suggests remediation strategies. It leverages libraries like Requests, BeautifulSoup, and SQLAlchemy, with a Flask-based dashboard for visualizing results.
-
-4. AI Image Recognition System - An advanced computer vision project using TensorFlow and OpenCV that can identify and classify objects in images with high accuracy. The system was trained on custom datasets and includes features like real-time video analysis and integration capabilities with other applications via a RESTful API.
-
-5. Hospital Management System - A comprehensive healthcare data management solution designed to streamline patient records, appointment scheduling, and medical inventory tracking. The system includes role-based access control, electronic health records (EHR) management, and reporting features. Built with Django, PostgreSQL, and React, it prioritizes data security and HIPAA compliance.
-
-Each project demonstrates Elvin's ability to combine technical excellence with practical problem-solving and user-centered design. You can find more details about these projects in the Projects section of this website, including live demos and GitHub repositories where available.`,
+  projects: projectsSummary(),
 
   hobbies: `Outside of coding, Elvin has several passions that keep him balanced and inspired:
 
