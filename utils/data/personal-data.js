@@ -27,6 +27,9 @@ export const personalData = {
   // Served from /public/resume — direct PDF download, no external viewer.
   resume: "/resume/Elvin-Humura-Resume.pdf",
   resumeFileName: "Elvin-Humura-Resume.pdf",
+  // Full CV, served from /public/cv — used by the hero "Download CV" button.
+  cv: "/cv/Elvin-Humura-CV.pdf",
+  cvFileName: "Elvin-Humura-CV.pdf",
   aboutMe: [
     "I'm a software developer who enjoys the whole journey of a product: shaping the idea, designing the system, writing the code and polishing the experience until it feels effortless.",
     "My work spans mobile apps, full-stack web platforms and backend services, with a strong interest in cybersecurity that keeps everything I build safe by default.",

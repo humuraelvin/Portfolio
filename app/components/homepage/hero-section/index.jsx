@@ -124,7 +124,7 @@ function HeroSection() {
                 Let&apos;s talk
                 <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
-              <a href={personalData.resume} download={personalData.resumeFileName} className="btn btn-outline group">
+              <a href={personalData.cv} download={personalData.cvFileName} className="btn btn-outline group">
                 <FiDownload className="transition-transform duration-300 group-hover:translate-y-0.5" />
                 Download CV
               </a>

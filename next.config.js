@@ -25,6 +25,15 @@ module.exports = {
           { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
         ],
       },
+      {
+        // Same direct-download behaviour for the full CV.
+        source: '/cv/:file*',
+        headers: [
+          { key: 'Content-Type', value: 'application/pdf' },
+          { key: 'Content-Disposition', value: 'attachment; filename="Elvin-Humura-CV.pdf"' },
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' },
+        ],
+      },
     ]
   },
 }
