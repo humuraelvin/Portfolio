@@ -37,7 +37,7 @@ export const projectsData = [
     image: "/projects/veecode.jpg",
     live: "https://veecode.vercel.app",
     extension: "https://marketplace.visualstudio.com/items?itemName=veecode.veecode",
-    code: "https://github.com/humuraelvin/veecode",
+    code: "",
   },
   {
     id: 3,
