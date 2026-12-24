@@ -7,6 +7,7 @@ function projectsSummary() {
       p.live && `live: ${p.live}`,
       p.playstore && `Google Play: ${p.playstore}`,
       p.appstore && `App Store: ${p.appstore}`,
+      p.extension && `VS Code Marketplace: ${p.extension}`,
       p.code && `code: ${p.code}`,
     ]
       .filter(Boolean)

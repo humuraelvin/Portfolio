@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import { FaApple, FaGithub, FaGooglePlay } from "react-icons/fa6";
 import { FiArrowUpRight, FiExternalLink } from "react-icons/fi";
+import { SiVisualstudiocode } from "react-icons/si";
 import ProjectCover from "./project-cover";
 
 const ease = [0.22, 1, 0.36, 1];
@@ -20,6 +21,7 @@ function ProjectCard({ project, index, large = false }) {
 
   const iconLinks = [
     project.code && { key: "code", label: "Source code on GitHub", icon: <FaGithub size={15} />, href: project.code },
+    project.extension && { key: "ext", label: "Install from the VS Code Marketplace", icon: <SiVisualstudiocode size={14} />, href: project.extension },
     project.playstore && { key: "play", label: "Get it on Google Play", icon: <FaGooglePlay size={13} />, href: project.playstore },
     project.appstore && { key: "ios", label: "Download on the App Store", icon: <FaApple size={15} />, href: project.appstore },
   ].filter(Boolean);

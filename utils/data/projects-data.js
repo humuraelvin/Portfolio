@@ -24,6 +24,23 @@ export const projectsData = [
   },
   {
     id: 2,
+    slug: "veecode",
+    name: "VeeCode",
+    tagline: "Find the line a hacker would find first",
+    description:
+      "A VS Code extension and web platform that scans your project line by line, marks every security vulnerability where it lives (SQL injection, XSS, hardcoded secrets, command injection and more, mapped to CWE and OWASP) and proposes a one-click fix. Also on Open VSX for Cursor, Windsurf and VSCodium.",
+    tools: ["TypeScript", "VS Code API", "Next.js", "Security", "OWASP"],
+    role: "Creator & Security Engineer",
+    category: "Security",
+    year: "2026",
+    featured: true,
+    image: "/projects/veecode.jpg",
+    live: "https://veecode.vercel.app",
+    extension: "https://marketplace.visualstudio.com/items?itemName=veecode.veecode",
+    code: "https://github.com/humuraelvin/veecode",
+  },
+  {
+    id: 3,
     slug: "talentix",
     name: "Talentix",
     tagline: "Rwanda's stage for real talent, on both stores",
@@ -41,7 +58,7 @@ export const projectsData = [
     live: "",
   },
   {
-    id: 3,
+    id: 4,
     slug: "crime-reporting-system",
     name: "Crime Reporting System",
     tagline: "Civic reporting with real-time case tracking",
@@ -57,7 +74,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/crime_rs-frontend",
   },
   {
-    id: 4,
+    id: 5,
     slug: "nexa-security",
     name: "NexaSecurity",
     tagline: "Network defence & pentesting toolkit",
@@ -73,7 +90,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/NexaSecurity",
   },
   {
-    id: 5,
+    id: 6,
     slug: "chaty-engine",
     name: "Chaty Engine",
     tagline: "Real-time messaging engine",
@@ -89,7 +106,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/chaty_engine",
   },
   {
-    id: 6,
+    id: 7,
     slug: "social-sphere",
     name: "Social Sphere",
     tagline: "Real-time social platform",
@@ -105,7 +122,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/SocialSphere",
   },
   {
-    id: 7,
+    id: 8,
     slug: "smart-voting-system",
     name: "Smart Voting System",
     tagline: "Tamper-proof elections on Ethereum",
@@ -121,7 +138,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/Smart-Voting-System",
   },
   {
-    id: 8,
+    id: 9,
     slug: "cfo-ai",
     name: "CFO.ai",
     tagline: "AI-powered onchain wallet",
@@ -137,7 +154,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/CFO.ai",
   },
   {
-    id: 9,
+    id: 10,
     slug: "educanvas",
     name: "EduCanvas",
     tagline: "Online submission system for RCA",
@@ -153,7 +170,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/EduCanvas",
   },
   {
-    id: 10,
+    id: 11,
     slug: "quantum-lock",
     name: "Quantum Lock",
     tagline: "Scanning, analysis & reporting toolkit",
@@ -169,7 +186,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/Quantum-Lock",
   },
   {
-    id: 11,
+    id: 12,
     slug: "contacts-manager",
     name: "Contacts Manager",
     tagline: "Typed MERN contact management",
@@ -185,7 +202,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/MERN-TS-Contact-manager--frontend",
   },
   {
-    id: 12,
+    id: 13,
     slug: "ecostep",
     name: "EcoTool Research Collector",
     tagline: "Phone-first community survey tool",
@@ -201,7 +218,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/ecostep_datacollector",
   },
   {
-    id: 13,
+    id: 14,
     slug: "hostel-management-system",
     name: "Hostel Management System",
     tagline: "Rooms, residents & complaints",
@@ -217,7 +234,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/HMS_php",
   },
   {
-    id: 14,
+    id: 15,
     slug: "library-management-system",
     name: "Library Management System",
     tagline: "Book tracking & lending",
@@ -233,7 +250,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/RCA_LBS_php",
   },
   {
-    id: 15,
+    id: 16,
     slug: "notes-app",
     name: "Snap Notes",
     tagline: "Laravel notes with categories",
@@ -249,7 +266,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/Laravel-snap",
   },
   {
-    id: 16,
+    id: 17,
     slug: "real-time-weather",
     name: "Real-Time Weather",
     tagline: "Live forecasts for any city, no API key",
@@ -265,7 +282,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/real-time-weather",
   },
   {
-    id: 17,
+    id: 18,
     slug: "real-time-chat",
     name: "Real-Time Chat",
     tagline: "AJAX-powered messaging",
@@ -281,7 +298,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/chat_php",
   },
   {
-    id: 18,
+    id: 19,
     slug: "agriculture-company-site",
     name: "Zou Agriculture",
     tagline: "Invest in farms, from the field up",
@@ -297,7 +314,7 @@ export const projectsData = [
     code: "https://github.com/humuraelvin/React-Agrip-page",
   },
   {
-    id: 19,
+    id: 20,
     slug: "portfolio",
     name: "Portfolio Website",
     tagline: "This site",
